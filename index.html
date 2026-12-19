@@ -18,11 +18,10 @@
   .lead { color: var(--ink2); font-size: 19px; margin: 0 0 18px; }
   .hero img { width: 200px; display: block; filter: drop-shadow(0 10px 18px rgba(0,0,0,.45)); }
   .badge { display: inline-block; background: var(--card); color: var(--gold); border-radius: 999px; padding: 6px 14px; font-weight: 600; font-size: 14px; }
-  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin-top: 36px; }
-  .card { background: var(--card); border-radius: 20px; padding: 18px; }
-  .card b { display: block; margin-bottom: 4px; }
-  .card p { margin: 0; color: var(--ink2); font-size: 15px; }
-  footer { margin-top: 40px; color: var(--ink2); font-size: 14px; }
+  .feat { margin-top: 40px; max-width: 620px; }
+  .feat h2 { font-size: 20px; line-height: 1.25; margin: 0 0 4px; color: var(--gold); }
+  .feat p { margin: 0 0 22px; color: var(--ink2); font-size: 16px; }
+  footer { margin-top: 40px; color: var(--ink2); font-size: 14px; display: flex; flex-wrap: wrap; gap: 8px 22px; }
   a { color: var(--accent); }
 </style>
 </head>
@@ -36,14 +35,20 @@
     </div>
     <img src="img/tex.png" alt="Tex, the Gecko Climb gecko, giving a thumbs up">
   </div>
-  <div class="grid">
-    <div class="card"><b>🧗 Every try counts</b><p>Slide Tex up the wall to where you fell, or top it. Lead climbs count your clipped quickdraws.</p></div>
-    <div class="card"><b>📐 The real wall</b><p>Wall height, overhangs, roofs and slabs, even a steep section in the middle of a route.</p></div>
-    <div class="card"><b>📊 Your progress</b><p>Grade pyramid, tries until the send, where you fall, and the muscle load of your sessions.</p></div>
-    <div class="card"><b>🔒 Your data</b><p>Stays on your phone. An account is optional, only to sync between phones.</p></div>
+  <div class="feat">
+    <h2>Every try counts</h2>
+    <p>Slide Tex up the wall to where you fell, or top it. Lead climbs count your clipped quickdraws.</p>
+    <h2>The wall of your gym</h2>
+    <p>Wall height, overhangs, roofs and slabs, even a steep section in the middle of a route.</p>
+    <h2>Your progress</h2>
+    <p>Grade pyramid, tries until the send, where you fall, and the muscle load of your sessions.</p>
+    <h2>Your data stays with you</h2>
+    <p>It lives on your phone. An account is optional, only to sync between phones.</p>
   </div>
   <footer>
-    <a href="privacy.html">Privacy policy / Adatvédelmi tájékoztató</a> · <a href="terms.html">Terms of use / Felhasználási feltételek</a> · <a href="delete-account.html">Delete account / Fiók törlése</a>
+    <a href="privacy.html">Privacy policy / Adatvédelmi tájékoztató</a>
+    <a href="terms.html">Terms of use / Felhasználási feltételek</a>
+    <a href="delete-account.html">Delete account / Fiók törlése</a>
   </footer>
 </main>
 </body>
