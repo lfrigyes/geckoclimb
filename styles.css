@@ -30,20 +30,6 @@ a:hover { color: var(--gold); }
 .skip:focus { top: 10px; }
 .wrap { max-width: var(--col); margin: 0 auto; padding-inline: 18px; }
 
-/* Tex and the raven on the wall, only in the side gutters, only on wide screens */
-.bgwall { display: none; }
-@media (min-width: 1280px) {
-  .bgwall { display: block; }
-  .gut { position: fixed; top: 0; bottom: 0; width: calc((100vw - var(--col)) / 2); z-index: -1; pointer-events: none; overflow: hidden; }
-  .gut.l { left: 0; } .gut.r { right: 0; }
-  .gut::before { content: ""; position: absolute; inset: 0; background: url(img/wall.svg) repeat-y 50% 0 / 150px auto; opacity: .08; }
-  .gut.r::before { background-position: 50% 300px; }
-  .gut img { position: absolute; left: 50%; top: 0; width: clamp(64px, calc((100vw - var(--col)) / 2 - 32px), 120px); height: auto; opacity: .34; margin-left: calc(clamp(64px, calc((100vw - var(--col)) / 2 - 32px), 120px) / -2); }
-  .gut .tex { visibility: hidden; will-change: transform; }
-  .gut .tex.on { visibility: visible; }
-  .gut .raven { top: auto; bottom: 14px; opacity: .26; }
-}
-
 /* header */
 .top { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-block: 10px; }
 .brand { display: flex; align-items: center; gap: 10px; color: var(--ink); text-decoration: none; font: 600 24px/1 var(--head); min-height: 44px; }
