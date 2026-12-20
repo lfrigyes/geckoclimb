@@ -4,55 +4,157 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Gecko Climb: free climbing logbook that works offline</title>
-<meta name="description" content="Gecko Climb is a free climbing logbook for boulder, top rope and lead. Log every try and send at your gym, see your grade pyramid, and keep all data on your phone. Works offline, no account needed.">
+<meta name="description" content="Gecko Climb is a free climbing logbook for boulder, top rope and lead. Log every try and send at your gym, see your grade pyramid, and keep all data on your phone. Works offline, no account needed. Android only.">
+<meta name="theme-color" content="#1d1b3a">
+<link rel="canonical" href="https://geckoclimb.app/">
 <link rel="icon" href="img/icon.png">
-<style>
-  :root { --bg: #1d1b3a; --card: #2f2c58; --ink: #fbf8ff; --ink2: #cfc9ea; --accent: #7cf29a; --gold: #ffd23f; }
-  * { box-sizing: border-box; }
-  body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif; }
-  main { max-width: 880px; margin: 0 auto; padding: 40px 16px 56px; }
-  .hero { display: grid; grid-template-columns: 1fr 220px; gap: 28px; align-items: center; }
-  @media (max-width: 640px) { .hero { grid-template-columns: 1fr; text-align: center; } .hero img { margin: 0 auto; } }
-  h1 { font-size: 44px; line-height: 1.1; margin: 0 0 10px; }
-  h1 span { color: var(--accent); }
-  .lead { color: var(--ink2); font-size: 19px; margin: 0 0 18px; }
-  .hero img { width: 200px; display: block; filter: drop-shadow(0 10px 18px rgba(0,0,0,.45)); }
-  .badge { display: inline-block; text-decoration: none; background: var(--card); color: var(--gold); border-radius: 999px; padding: 6px 14px; font-weight: 600; font-size: 14px; }
-  .feat { margin-top: 40px; max-width: 620px; }
-  .feat h2 { font-size: 20px; line-height: 1.25; margin: 0 0 4px; color: var(--gold); }
-  .feat p { margin: 0 0 22px; color: var(--ink2); font-size: 16px; }
-  footer { margin-top: 40px; color: var(--ink2); font-size: 14px; display: flex; flex-wrap: wrap; gap: 8px 22px; }
-  a { color: var(--accent); }
-</style>
+<link rel="apple-touch-icon" href="img/icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Gecko Climb">
+<meta property="og:title" content="Gecko Climb: free climbing logbook that works offline">
+<meta property="og:description" content="Gecko Climb is a free climbing logbook for boulder, top rope and lead. Log every try and send at your gym, see your grade pyramid, and keep all data on your phone. Works offline, no account needed. Android only.">
+<meta property="og:url" content="https://geckoclimb.app/">
+<meta property="og:image" content="https://geckoclimb.app/img/og.jpg">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="500">
+<meta property="og:image:alt" content="Gecko Climb: Tex the gecko in a cowboy hat and the raven belayer next to the app name">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Gecko Climb: free climbing logbook that works offline">
+<meta name="twitter:description" content="Gecko Climb is a free climbing logbook for boulder, top rope and lead. Log every try and send at your gym, see your grade pyramid, and keep all data on your phone. Works offline, no account needed. Android only.">
+<meta name="twitter:image" content="https://geckoclimb.app/img/og.jpg">
+<meta name="twitter:image:alt" content="Gecko Climb: Tex the gecko in a cowboy hat and the raven belayer next to the app name">
+<link rel="preload" href="fonts/fredoka-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "SoftwareApplication",
+ "name": "Gecko Climb",
+ "applicationCategory": "SportsApplication",
+ "operatingSystem": "Android",
+ "description": "Gecko Climb is a free climbing logbook for boulder, top rope and lead. Log every try and send at your gym, see your grade pyramid, and keep all data on your phone. Works offline, no account needed. Android only.",
+ "url": "https://geckoclimb.app/",
+ "image": "https://geckoclimb.app/img/og.jpg",
+ "installUrl": "https://play.google.com/store/apps/details?id=app.geckoclimb.tex&referrer=utm_source%3Dgeckoclimb.app",
+ "offers": {
+  "@type": "Offer",
+  "price": "0",
+  "priceCurrency": "USD"
+ }
+}
+</script>
 </head>
 <body>
-<main>
-  <div class="hero">
-    <div>
-      <h1>Gecko <span>Climb</span></h1>
-      <p class="lead">A free climbing logbook for boulder, top rope and lead. Log your gym's routes and every try, see how high you got, and watch Tex the gecko climb with you. It works offline and needs no account.</p>
-      <a class="badge" href="https://play.google.com/store/apps/details?id=app.geckoclimb.tex">Get it on Google Play</a>
+<a class="skip" href="#main">Skip to the content</a>
+<div class="bgwall" aria-hidden="true">
+  <div class="gut l"></div>
+  <div class="gut r"><img class="tex on" src="img/bg-tex-a.webp" alt="" width="240" height="355"><img class="tex" src="img/bg-tex-b.webp" alt="" width="240" height="355"></div>
+</div>
+<header class="wrap top">
+  <a class="brand" href="index.html"><img src="img/icon.png" alt="" width="38" height="38">Gecko Climb</a>
+  <nav aria-label="Main">
+    <a href="whats-new.html">What's new</a>
+    <a href="track-where-you-fall.html">Where you fall</a>
+    <a class="btn sm" href="https://play.google.com/store/apps/details?id=app.geckoclimb.tex&referrer=utm_source%3Dgeckoclimb.app" target="_blank" rel="noopener" data-pop>Google Play</a>
+  </nav>
+</header>
+<main id="main">
+<div class="wrap hero">
+  <div>
+    <h1>Log every try. Tex climbs with you.</h1>
+    <p class="lede">Gecko Climb is a free logbook for boulder, top rope and lead. Slide Tex up the wall to the spot where you fell, or all the way to the top. It works offline and needs no account.</p>
+    <ul class="chips" aria-label="Climbing modes"><li>Boulder</li><li>Top rope</li><li>Lead</li></ul>
+    <div class="cta">
+      <a class="btn" href="https://play.google.com/store/apps/details?id=app.geckoclimb.tex&referrer=utm_source%3Dgeckoclimb.app" target="_blank" rel="noopener" data-pop>Get it on Google Play</a>
+      <p class="note">For Android phones. There is no iPhone version.</p>
     </div>
-    <img src="img/tex.png" alt="Tex, the Gecko Climb gecko, giving a thumbs up">
   </div>
-  <div class="feat">
+  <div class="stage">
+    <span class="hold a" aria-hidden="true"></span><span class="hold b" aria-hidden="true"></span><span class="hold c" aria-hidden="true"></span>
+    <figure class="phone "><img src="img/screen-boulder.webp" alt="The Gecko Climb route screen: Tex the gecko on a boulder wall with a height slider at 70 percent and the buttons I fell here and Topped it" width="620" height="1342"></figure>
+    <button class="texbtn" type="button" data-pop aria-label="Tap Tex for a little party"><img src="img/tex-thumbs.webp" alt="" aria-hidden="true" width="399" height="700"></button>
+  </div>
+</div>
+
+<div class="wrap row">
+  <div>
     <h2>Log every try, not just the sends</h2>
-    <p>Slide Tex up the wall to where you fell, or top it. Each route keeps its tries, its sends and its history. Lead climbs count your clipped quickdraws.</p>
-    <h2>The wall of your gym</h2>
-    <p>Set up the wall height, overhangs, roofs and slabs, even a steep section in the middle of a route, and number the lines the way your gym does. It works at any gym.</p>
-    <h2>Your grade pyramid and progress</h2>
-    <p>See routes sent and routes tried per grade, how many tries a send takes, where on the wall you fall, your sessions day by day, and the muscle load of your week.</p>
-    <h2>Offline, free, no account</h2>
-    <p>Everything is stored on your phone, so logging works without a connection. An account is optional, only to sync between phones, and you can save a backup file of all your climbs. The app is free and shows ads; invite three friends who climb and it turns ad-free for you.</p>
-    <h2>New to logging climbs?</h2>
-    <p>Read <a href="how-to-track-climbing-grades-and-attempts.html">how to track climbing grades and attempts on your phone</a>.</p>
+    <p>Pick a route and slide Tex up the wall until he stops where you fell. Or take him to the top. Every route keeps all its tries and sends, and the history can be edited or deleted.</p>
+    <p>Top a route and Tex throws a little party.</p>
   </div>
-  <footer>
-    <a href="how-to-track-climbing-grades-and-attempts.html">How to track climbing grades and attempts</a>
-    <a href="privacy.html">Privacy policy / Adatvédelmi tájékoztató</a>
-    <a href="terms.html">Terms of use / Felhasználási feltételek</a>
-    <a href="delete-account.html">Delete account / Fiók törlése</a>
-  </footer>
+  <div class="shot"><span class="hold a" style="right:-14px;top:10px" aria-hidden="true"></span><figure class="phone r"><img src="img/screen-party.webp" alt="The Sent celebration screen in Gecko Climb: Tex the gecko inside a gold ring with confetti around him, above a row of five effort buttons" width="620" height="1342"></figure></div>
+</div>
+
+<div class="wrap"><div class="band">
+  <div class="inner lead-grid">
+    <div class="lead-art">
+      <figure class="phone "><img src="img/screen-lead.webp" alt="The lead route screen in Gecko Climb: Tex has clipped five of ten quickdraws, shown as clip 5 of 10" width="620" height="1342"></figure>
+      <img class="raven" src="img/raven.webp" alt="" aria-hidden="true" width="420" height="557">
+    </div>
+    <div>
+      <h2>Lead mode counts the quickdraws with you</h2>
+      <p>On a lead route you count the quickdraws you clip, and Tex clips along. If you fall, you tell the app the last draw you clipped and it logs the spot. The raven stays on the ground and keeps the rope.</p>
+      <p><a href="track-where-you-fall.html">How falls and quickdraws are logged</a></p>
+    </div>
+  </div>
+</div></div>
+
+<div class="wrap duo">
+  <div class="duocol">
+    <h2>The wall of your gym, set up your way</h2>
+    <p>Set the wall height, and say whether it is vertical, overhanging or a slab. A steeper section on part of a route works too. Name each route next to its number and give it a grade. Tap a hold to climb that route again, or to see its history.</p>
+    <figure class="phone "><img src="img/screen-wall.webp" alt="The Gecko Climb wall screen: nine named routes with numbers, grades and tries, shown as coloured holds on a gym wall" width="620" height="1342"></figure>
+  </div>
+  <div class="duocol">
+    <h2>Your grade pyramid and your week</h2>
+    <p>The grade pyramid shows routes sent against routes tried, grade by grade. You also see how many tries a send takes, where on the wall you fall, your sessions day by day, and the muscle load of your week.</p>
+    <figure class="phone r"><img src="img/screen-stats.webp" alt="The Gecko Climb stats screen: summary tiles for lines sent and hardest send, and a grade pyramid with sent and tried bars per grade" width="620" height="1342"></figure>
+  </div>
+</div>
+
+<div class="wrap"><div class="band">
+  <div class="inner offline-grid">
+    <div>
+      <h2>Offline, free and no account</h2>
+      <p>Everything is stored on your phone, so logging works when the gym has no signal. You do not need an account. An account is optional, and only there to sync your climbs between phones. You can save a backup file and restore it later, and you can delete your account and cloud data inside the app.</p>
+      <p>The app is free and shows ads. When three friends who climb join with your invite code, the ads go away for you.</p>
+    </div>
+    <img src="img/tex-climb.webp" alt="" aria-hidden="true" width="300" height="443">
+  </div>
+</div></div>
+
+<section class="wrap guides">
+  <h2>New to logging climbs?</h2>
+  <p>Two short guides to start with. The rest are linked at the bottom of the page.</p>
+  <ul class="glist">
+    <li><a href="climbing-log-for-beginners.html">A climbing log for beginners</a><p>How to log your first gym session without turning it into homework.</p></li>
+    <li><a href="offline-climbing-log.html">A climbing log that works offline</a><p>Why a logbook should keep working with no signal, and how to test that yourself.</p></li>
+  </ul>
+</section>
+
+<section class="wrap final">
+  <h2>Ready to log your next climb?</h2>
+  <p>Gecko Climb is free on Google Play.</p>
+  <a class="btn" href="https://play.google.com/store/apps/details?id=app.geckoclimb.tex&referrer=utm_source%3Dgeckoclimb.app" target="_blank" rel="noopener" data-pop>Get it on Google Play</a>
+</section>
 </main>
+<footer class="wrap">
+  <div class="foot">
+    <nav aria-label="Guides"><h2>Guides</h2><ul><li><a href="offline-climbing-log.html">A climbing log that works offline</a></li><li><a href="climbing-log-for-beginners.html">A climbing log for beginners</a></li><li><a href="track-where-you-fall.html">Track where you fall</a></li><li><a href="how-to-track-climbing-grades-and-attempts.html">How to track climbing grades and attempts</a></li><li><a href="whats-new.html">What's new</a></li></ul></nav>
+    <nav class="legal" aria-label="Legal"><h2>Legal</h2><ul>
+      <li><a href="privacy.html">Privacy policy / <span lang="hu">Adatvédelmi tájékoztató</span></a></li>
+      <li><a href="terms.html">Terms of use / <span lang="hu">Felhasználási feltételek</span></a></li>
+      <li><a href="accessibility.html">Accessibility statement / <span lang="hu">Akadálymentességi nyilatkozat</span></a></li>
+      <li><a href="delete-account.html">Delete account / <span lang="hu">Fiók törlése</span></a></li>
+    </ul></nav>
+    <div><h2>Contact</h2>
+      <p>Gecko Climb is a hobby project by one climber. Feedback is welcome.</p>
+      <ul><li><a href="mailto:geckoclimb.app@gmail.com">geckoclimb.app@gmail.com</a></li><li><a href="feedback.html">Feedback page</a></li></ul>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=app.geckoclimb.tex&referrer=utm_source%3Dgeckoclimb.app" target="_blank" rel="noopener" data-pop>Get it on Google Play</a>
+    </div>
+  </div>
+</footer>
+<script src="script.js" defer></script>
 </body>
 </html>
