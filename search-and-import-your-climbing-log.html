@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Search your routes and bring your old climbing log</title>
+<meta name="description" content="Gecko Climb 1.0.9 adds a route search, name sorting, CSV export and an import for logbooks from other climbing apps.">
+<meta name="theme-color" content="#1d1b3a">
+<link rel="canonical" href="https://geckoclimb.app/search-and-import-your-climbing-log.html">
+<link rel="icon" href="img/icon.png">
+<link rel="apple-touch-icon" href="img/icon.png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Gecko Climb">
+<meta property="og:title" content="Search your routes and bring your old climbing log">
+<meta property="og:description" content="Gecko Climb 1.0.9 adds a route search, name sorting, CSV export and an import for logbooks from other climbing apps.">
+<meta property="og:url" content="https://geckoclimb.app/search-and-import-your-climbing-log.html">
+<meta property="og:image" content="https://geckoclimb.app/img/og.jpg">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="500">
+<meta property="og:image:alt" content="Gecko Climb: Tex the gecko in a cowboy hat and the raven belayer next to the app name">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Search your routes and bring your old climbing log">
+<meta name="twitter:description" content="Gecko Climb 1.0.9 adds a route search, name sorting, CSV export and an import for logbooks from other climbing apps.">
+<meta name="twitter:image" content="https://geckoclimb.app/img/og.jpg">
+<meta name="twitter:image:alt" content="Gecko Climb: Tex the gecko in a cowboy hat and the raven belayer next to the app name">
+<link rel="preload" href="fonts/fredoka-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Article",
+ "headline": "Search your routes and bring your old climbing log",
+ "description": "Gecko Climb 1.0.9 adds a route search, name sorting, CSV export and an import for logbooks from other climbing apps.",
+ "datePublished": "2026-12-21",
+ "dateModified": "2026-12-21",
+ "inLanguage": "en",
+ "mainEntityOfPage": "https://geckoclimb.app/search-and-import-your-climbing-log.html",
+ "image": "https://geckoclimb.app/img/og.jpg",
+ "author": {
+  "@type": "Organization",
+  "name": "Gecko Climb",
+  "url": "https://geckoclimb.app/"
+ },
+ "publisher": {
+  "@type": "Organization",
+  "name": "Gecko Climb",
+  "url": "https://geckoclimb.app/"
+ }
+}
+</script>
+<meta name="google-adsense-account" content="ca-pub-8805133031575103">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<header class="wrap top">
+  <a class="brand" href="index.html"><img src="img/icon.png" alt="" width="38" height="38">Gecko Climb</a>
+  <nav aria-label="Main">
+    <a href="whats-new.html">What's new</a>
+    <a href="track-where-you-fall.html">Where you fall</a>
+    <a class="btn sm" href="https://play.google.com/store/apps/details?id=app.geckoclimb.tex&referrer=utm_source%3Dgeckoclimb.app" target="_blank" rel="noopener" data-pop>Google Play</a>
+  </nav>
+</header>
+<main id="main" class="wrap artpage has-aside">
+<div class="artmain">
+<div class="arthead">
+  <div><h1>Search your routes and bring your old climbing log</h1><p class="meta">21 December 2026</p></div>
+  <img src="img/tex-climb.webp" alt="" aria-hidden="true" width="150" height="221">
+</div>
+<article class="article">
+  <p class="intro">Version 1.0.9 of Gecko Climb makes a long list of routes easier to handle, and it lets you move your history in or out. Here is what changed and how to use it.</p>
+
+  <h2>Find a route by number or name</h2>
+  <p>The wall screen has a search box above the route list. Type a number or part of a name and the list narrows as you type. A counter beside the Filter and sort button says how many routes match, and if none do, the list says so instead of going blank. Search works together with the grade, colour and style filters, and it clears when you change gym or reset the filters.</p>
+  <div class="fig phones inline-shot"><figure class="phone "><img src="img/screen-wall.webp" alt="The Gecko Climb wall screen with named routes, each with a number, a grade and its tries so far" width="620" height="1342"></figure></div>
+
+  <h2>Sort by name</h2>
+  <p>Under Filter and sort there is a new <strong>By name</strong> option. Names are sorted the way a person reads them, so Route 2 comes before Route 10.</p>
+
+  <h2>Take your log out as a CSV</h2>
+  <p>The backup card has an <strong>Export CSV</strong> button. Pick a report and a period, and the app makes a CSV file for a spreadsheet and hands it to your phone's share sheet, so you choose where it goes. It is a plain copy of your own data.</p>
+
+  <h2>Bring a log from another app</h2>
+  <p>Next to the export button, <strong>Import from another app</strong> opens a file picker for a CSV, JSON or text export. The importer looks for the usual columns (date, gym, route, grade, climb type, result) and works out the separator itself.</p>
+  <ul>
+    <li>Boulder grades in the V scale and sport grades in the YDS scale are converted to the Font scale the app uses.</li>
+    <li>Imported tries are added to what you already have. Nothing is overwritten, and a try that is already in the log is not added twice.</li>
+    <li>Gyms with the same name are merged. Rows with no gym go into a gym called Imported.</li>
+    <li>When it finishes, a message says how many tries and routes were added and how many rows were skipped.</li>
+  </ul>
+  <p>Every app writes its export a little differently, so this importer was built for the common layout and has not been checked against every app. If a file does not import cleanly, send it to us through the feedback page and we will look at it.</p>
+
+  <h2>Small things</h2>
+  <p>A new Account screen gathers the links to rate the app and send feedback. Hungarian wording was tidied, and a few small bugs were fixed.</p>
+
+  <div class="cta-end"><a class="btn" href="https://play.google.com/store/apps/details?id=app.geckoclimb.tex&referrer=utm_source%3Dgeckoclimb.app" target="_blank" rel="noopener" data-pop>Get it on Google Play</a><p>Free on Google Play, for Android.</p></div>
+  <section class="more"><h2>More guides</h2><ul class="glist"><li><a href="track-where-you-fall.html">Track where you fall</a><p>Log the spot where each fall happens and see where on the wall your falls bunch up.</p></li><li><a href="climbing-log-for-beginners.html">A climbing log for beginners</a><p>How to log your first gym session without turning it into homework.</p></li><li><a href="how-to-track-climbing-grades-and-attempts.html">How to track climbing grades and attempts</a><p>Five things to write down, an example session, and how to read a grade pyramid.</p></li></ul></section>
+</article>
+</div>
+<aside class="aside" aria-label="Screens from the app"><div class="stick"><figure class="phone "><img src="img/screen-wall.webp" alt="The Gecko Climb wall screen with named routes, each with a number, a grade and its tries so far" width="620" height="1342"></figure></div></aside>
+</main>
+<footer class="wrap">
+  <div class="foot">
+    <nav aria-label="Guides"><h2>Guides</h2><ul><li><a href="offline-climbing-log.html">A climbing log that works offline</a></li><li><a href="climbing-log-for-beginners.html">A climbing log for beginners</a></li><li><a href="track-where-you-fall.html">Track where you fall</a></li><li><a href="search-and-import-your-climbing-log.html">Search and import your log</a></li><li><a href="how-to-track-climbing-grades-and-attempts.html">How to track climbing grades and attempts</a></li><li><a href="whats-new.html">What's new</a></li></ul></nav>
+    <nav class="legal" aria-label="Legal"><h2>Legal</h2><ul>
+      <li><a href="privacy.html">Privacy policy / <span lang="hu">Adatvédelmi tájékoztató</span></a></li>
+      <li><a href="terms.html">Terms of use / <span lang="hu">Felhasználási feltételek</span></a></li>
+      <li><a href="accessibility.html">Accessibility statement / <span lang="hu">Akadálymentességi nyilatkozat</span></a></li>
+      <li><a href="delete-account.html">Delete account / <span lang="hu">Fiók törlése</span></a></li>
+    </ul></nav>
+    <div><h2>Contact</h2>
+      <p>Gecko Climb is a hobby project by one climber. Feedback is welcome.</p>
+      <ul><li><a href="mailto:geckoclimb.app@gmail.com">geckoclimb.app@gmail.com</a></li><li><a href="feedback.html">Feedback page</a></li></ul>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=app.geckoclimb.tex&referrer=utm_source%3Dgeckoclimb.app" target="_blank" rel="noopener" data-pop>Get it on Google Play</a>
+    </div>
+  </div>
+</footer>
+<script src="script.js" defer></script>
+</body>
+</html>
